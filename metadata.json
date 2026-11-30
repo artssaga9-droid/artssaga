@@ -1,0 +1,6 @@
+{
+  "name": "Kerson Art",
+  "description": "Custom sticker workshop, vehicle graphics, shop signage, graphic design, and printing services in Pesalai, Mannar District, Sri Lanka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
